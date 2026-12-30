@@ -1,0 +1,10 @@
+initial [0.31471928194747 +/- 2.47e-15]
+scale [10.436717507191 +/- 2.67e-13]
+later product lower [0.78222390506260 +/- 2.50e-15]
+earlier product upper [1.8628810500899 +/- 2.80e-14]
+phase ratio lower [1.3792190253075 +/- 4.20e-14]
+rejected field 0
+rejected field 1
+rejected field 2
+rejected field 3
+rejected field 4

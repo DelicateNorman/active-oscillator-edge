@@ -1,0 +1,8 @@
+even moment 2 [0.981734548565556 +/- 3.30e-16]
+even moment 20 [0.910200196592806 +/- 1.44e-17]
+even moment 100 [0.675179158480329 +/- 2.96e-16]
+even moment 500 [0.157397395623105 +/- 2.36e-16]
+even moment 900 [0.0399963119375946 +/- 3.83e-17]
+initial scaled plus half 100 [6.573904393812924 +/- 3.47e-16]
+initial scaled plus half 1500 [24.72860034236364 +/- 2.08e-15]
+short expansion rejected
